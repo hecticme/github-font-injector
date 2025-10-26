@@ -1,0 +1,18 @@
+{
+  "name": "Github Font Injector",
+  "description": "Configure font family of Github",
+  "icons": {
+    "16": "img/github-font-injector-16.png",
+    "32": "img/github-font-injector-32.png",
+    "48": "img/github-font-injector-48.png",
+    "128": "img/github-font-injector-128.png"
+  },
+  "version": "1.0",
+  "manifest_version": 3,
+  "content_scripts": [
+    {
+      "matches": ["https://*.github.com/*", "https://github.com/*"],
+      "css": ["main.css"]
+    }
+  ]
+}
