@@ -1,0 +1,8 @@
+body {
+  /* We can't use `!important` on custom properties so we apply this to `body` to override css in `:root`. */
+  /* This makes Github use the browser's monospace font family instead of system's. */
+  --fontStack-monospace: monospace, ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono;
+
+  /* Make sure to disable ligature. */
+  font-variant: none !important;
+}
