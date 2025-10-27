@@ -6,3 +6,7 @@ body {
   /* Make sure to disable ligature. */
   font-variant-ligatures: none !important;
 }
+
+.markdown-body table {
+  font-variant-ligatures: none !important;
+}
