@@ -4,5 +4,5 @@ body {
   --fontStack-monospace: monospace, ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono;
 
   /* Make sure to disable ligature. */
-  font-variant: none !important;
+  font-variant-ligatures: none !important;
 }
